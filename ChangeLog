@@ -1,0 +1,319 @@
+Birleşik Halk Dergisi — Değişiklik Kaydı (ChangeLog)
+====================================================
+
+Bu dosya, depodaki ilk commit'ten (37f7c6c) itibaren tüm commit'lerin
+kronolojik sırayla Türkiye Türkçesi açıklamalarını içerir. Tüm commit'ler
+Mert Gör tarafından yapılmıştır.
+
+[1] 37f7c6c — 2025-02-28
+Başlık: Birleşik Halk Dergisi
+Açıklama: Depo ilk kez oluşturuldu. Sitenin ilk iskeleti olan index.html,
+styles.css, README.md, LICENSE ve by-nd.markdown dosyaları ile ATA.jpg,
+Turk.png ve birhalk.logo.svg görselleri eklendi.
+
+[2] f138072 — 2025-02-28
+Başlık: png logo eklendi
+Açıklama: Sitenin PNG biçimindeki logosu olan img/birhalk.logo.png eklendi.
+
+[3] 95f4c51 — 2025-02-28
+Başlık: Mustafa Kemal Atatürk ve bir vatandaş
+Açıklama: README.md dosyasına Mustafa Kemal Atatürk görseli ve açıklaması
+eklendi.
+
+[4] 6ab04d1 — 2025-02-28
+Başlık: Logomuz Kamu Malı yani Public Domain'dir
+Açıklama: README.md dosyasına logonun kamu malı (Public Domain) olduğunu
+belirten bilgi eklendi.
+
+[5] 02aceec — 2025-03-02
+Başlık: CC BY-ND 4.0 veya sonraki sürüm
+Açıklama: index.html içindeki lisans ifadesi CC BY-ND 4.0 veya sonraki
+sürümler olarak güncellendi.
+
+[6] 87e5043 — 2025-03-13
+Başlık: yeni sayfa
+Açıklama: index.html ve styles.css yeni sayfa düzeni için yeniden
+düzenlendi. Eski logo dosyaları (birhalk.logo.png ve birhalk.logo.svg)
+kaldırıldı; README.md güncellendi.
+
+[7] d4df2cb — 2025-03-14
+Başlık: CSS düzenlemeleri yapıldı
+Açıklama: index.html ve styles.css üzerinde CSS düzenlemeleri yapılarak
+sayfa görünümü iyileştirildi.
+
+[8] b6c9560 — 2025-03-14
+Başlık: 12 px paragpraf
+Açıklama: styles.css içinde paragraf yazı boyutu 12 piksel olarak ayarlandı.
+
+[9] 0e32701 — 2025-03-23
+Başlık: License is now CC BY-SA 4.0 or later
+Açıklama: Projenin belge lisansı CC BY-ND 4.0'dan CC BY-SA 4.0 veya sonraki
+sürümlerine geçirildi. LICENSE, README.md ve index.html güncellendi;
+by-nd.markdown dosyası by-sa.markdown olarak yeniden adlandırıldı.
+
+[10] 08facde — 2025-03-23
+Başlık: blog articles and README with CC BY-SA 4.0 or later
+Açıklama: blog/ altında README.md ve "Özgür Yazılım" yazısının docx, md, odt,
+pdf ve txt biçimleri CC BY-SA 4.0 veya sonraki sürüm lisansıyla eklendi.
+
+[11] 9bac9ec — 2025-03-23
+Başlık: one line break
+Açıklama: blog/ozgurvemilliyazilim.md dosyasında satır sonu düzeltmesi
+yapıldı.
+
+[12] da9137c — 2025-04-02
+Başlık: merhaba mesajı
+Açıklama: blog/.gitignore dosyası ve ilk karşılama metni olan
+blog/birlesik_halk_dergisi.md eklendi.
+
+[13] 851f5a9 — 2025-04-03
+Başlık: Afrikanın Yaşam Felsefesi Ubuntu kitabını anlatmak isterim
+Açıklama: Mungi Ngomane'nin "Afrikanın Yaşam Felsefesi Ubuntu" kitabını
+konu alan blog/ubuntu.md yazısı eklendi.
+
+[14] 2c06d91 — 2025-04-03
+Başlık: birhalk logo
+Açıklama: img/birhalk.png logo dosyası eklendi.
+
+[15] 48b2c2f — 2025-04-03
+Başlık: birhalk svg
+Açıklama: img/birhalk.svg vektörel logo dosyası eklendi.
+
+[16] 6f9c905 — 2025-06-09
+Başlık: Yazılımın Siyaseti olur mu ?
+Açıklama: "Yazılımın Siyaseti Olur mu?" başlıklı yazı
+blog/yazilimin_siyaseti_olur_mu.md dosyası olarak eklendi.
+
+[17] 7bb26f6 — 2025-06-09
+Başlık: lisans bağlantısı kaldırıldı
+Açıklama: "Yazılımın Siyaseti Olur mu?" yazısındaki lisans bağlantısı
+kaldırıldı.
+
+[18] 01ca7a9 — 2025-06-17
+Başlık: yeni logo
+Açıklama: Yeni logo dosyaları img/283688.png ve img/hands-united.svg
+eklendi.
+
+[19] 132631d — 2025-06-18
+Başlık: Diller ve Dünyalar
+Açıklama: "Yazılımın Siyaseti Olur mu? Diller ve Dünyalar" yazısı
+blog/yazilimin_siyaseti_olur_mu_diller_ve_dunyalar.md olarak eklendi.
+
+[20] 2a1be60 — 2025-06-19
+Başlık: Matrix has you !
+Açıklama: "Matrix" başlıklı yazı blog/matrix.md dosyası olarak eklendi.
+
+[21] 99933c4 — 2025-06-19
+Başlık: Türk Güneşi
+Açıklama: "Türk Güneşi" logosunun PNG ve SVG sürümleri
+(img/birhalk_yeni.png ve img/birhalk_yeni.svg) eklendi.
+
+[22] 54680d5 — 2025-06-21
+Başlık: Aliya İzzettbegoviç, Attila İlhan, Yazarlık atölyesi
+Açıklama: Aliya İzzetbegoviç, Attilâ İlhan ve yazarlık atölyesi üzerine
+okuma listesi blog/okuma_listem_20250621.md olarak eklendi.
+
+[23] caf1490 — 2025-06-21
+Başlık: Bağlantılar kaldırıldı sadece kitap ismi, yazar ve yayınevi anıldı
+Açıklama: Okuma listesindeki bağlantılar kaldırıldı; yalnızca kitap adı,
+yazar adı ve yayınevi bilgileri bırakıldı.
+
+[24] 55724e6 — 2025-06-27
+Başlık: Altruizm Copilot notlarım
+Açıklama: Altruizm üzerine Copilot ile alınan notlar blog/altruism.md
+dosyası olarak eklendi.
+
+[25] de057f7 — 2025-09-10
+Başlık: yeniden
+Açıklama: "Yeniden" başlıklı yazı blog/yeniden.md dosyası olarak eklendi.
+
+[26] 8a9a751 — 2025-09-10
+Başlık: Eğrisiyle doğrusuyla GNU, Linux, Açık Kaynak ve Özgür Yazılım...
+Açıklama: GNU, Linux, Açık Kaynak ve Özgür Yazılım arasındaki ilişkileri
+ve büyük şirketlerin Açık Kaynak üzerindeki etkisini tartışan
+blog/GNU_son_mu.md yazısı eklendi.
+
+[27] c054c60 — 2025-09-11
+Başlık: Ve herşey bir satır kod ile başladı
+Açıklama: "Ve her şey bir satır kod ile başladı" temalı yaşam döngüsü yazısı
+blog/yasam_dongusu.md olarak eklendi.
+
+[28] e4b253b — 2025-10-25
+Başlık: Özgür doğan yazılımı tekrar özgür kılanlara teşekkürler
+Açıklama: Richard Stallman, BSD ekolü, Linux ve diğer katkıcılara teşekkür
+içeren "Özgür Yazılım Özgür Toplum" yazısı blog/ozguryazilimozgurtoplum.md
+olarak eklendi.
+
+[29] b88ba8f — 2025-10-26
+Başlık: birhalk.xyz birleşik halk dergisi nasıl bir dergidir?
+Açıklama: "Birleşik Halk Dergisi nasıl bir dergidir?" sorusunun Microsoft
+Copilot'a sorulduğu içerik blog/birhalk.md olarak eklendi.
+
+[30] ca1888b — 2025-11-08
+Başlık: Daha iyi bir bilim olarak sanat
+Açıklama: Bilim, sanat, nedensellik ve yaratılış üzerine düşünceleri içeren
+blog/daha_iyi_bir_bilim_olarak_sanat.md yazısı eklendi.
+
+[31] d1fe27b — 2025-11-08
+Başlık: Yazar olmak bu kadar zor mu?
+Açıklama: Yazarlık, kuralcılık ve içinden geldiği gibi yazmak üzerine
+blog/yazarlik_hakkinda.md yazısı eklendi.
+
+[32] 77b1a39 — 2025-11-09
+Başlık: Attilâ İlhan ve yeni bir kültürel-ekonomik sentez
+Açıklama: Attilâ İlhan'ın Osmanlı Türk medeniyeti birikiminden hareketle
+yeni bir kültürel ve ekonomik sentez önerisini ele alan
+blog/Attila_Ilhan_Hangi_Sentez.md yazısı eklendi.
+
+[33] eafeafe — 2025-11-09
+Başlık: Geç olsun güç olmasın
+Açıklama: Geçici çözümlerin, küçük değişikliklerin ve kelebek etkisinin
+önemini anlatan blog/gec_olsun_guc_olmasin.md yazısı eklendi.
+
+[34] 9b2c660 — 2025-11-23
+Başlık: Merhaba,
+Açıklama: Yazarlık yol haritasını içeren blog/yazarlik_yol_haritam.md yazısı
+eklendi.
+
+[35] c083696 — 2025-11-24
+Başlık: Kuvayi milliye anlayışı ve milli dayanışma
+Açıklama: Güvenlik güçleri ile halk arasındaki işbirliğini ve Kuvâ-yi Milliye
+anlayışını ele alan blog/milli.md yazısı eklendi; blog/altruism.md güncellendi.
+
+[36] e308c26 — 2025-11-26
+Başlık: Merhaba,
+Açıklama: Artı değer üzerine kısa notları içeren
+blog/arti_deger_uzerine_kisa_notlar.md yazısı eklendi.
+
+[37] 7cc61c2 — 2025-11-26
+Başlık: anlam hatası giderildi
+Açıklama: Artı değer üzerine kısa notlar yazısındaki anlam hatası düzeltildi.
+
+[38] fc283c0 — 2025-11-26
+Başlık: imla düzenlemesi
+Açıklama: Artı değer üzerine kısa notlar yazısında imla düzenlemesi yapıldı.
+
+[39] 6768520 — 2025-11-26
+Başlık: sonra
+Açıklama: Artı değer üzerine kısa notlar yazısında sonraki düzenleme/ekleme
+yapıldı.
+
+[40] b4667ed — 2025-11-29
+Başlık: Merhaba değerli okurlar...
+Açıklama: "Adil Hükümdar" eseri üzerine yazılan blog/thejustprince.md dosyası
+eklendi.
+
+[41] f3230ed — 2025-12-21
+Başlık: # Karl Marx ve Yapay zeka ( taslak )
+Açıklama: "Karl Marx ve Yapay Zeka" taslak yazısı blog/marx_ai.md olarak ve
+ilgili img/marxgnu.png görseli eklendi.
+
+[42] 0d169aa — 2025-12-25
+Başlık: Türk Bozkurt Türk Güneşi ve 400x400 inkscape svg ve png
+Açıklama: Türk Bozkurt/Türk Güneşi görsellerinin SVG ve 400x400 PNG
+sürümleri (img/turk.svg, img/turk400x400.svg ve img/turk400x400.svg.png)
+eklendi.
+
+[43] 5c5aa08 — 2025-12-30
+Başlık: Dağları aşan kedicik :D
+Açıklama: "Dağları Aşan Kedicik" başlıklı metin blog/kedicik.txt olarak
+eklendi.
+
+[44] 1d054e2 — 2026-01-13
+Başlık: emperyalizm, sosyalizm ve diyalektik materyalizm
+Açıklama: Emperyalizm, sosyalizm ve diyalektik materyalizmi ele alan
+blog/emperyalizm_sosyalizm_nedir.md yazısı eklendi.
+
+[45] 3a6685a — 2026-02-01
+Başlık: Araç ve Amaç dengesi
+Açıklama: Araç ve amaç dengesi üzerine blog/arac_amac_dengesi_hakkinda.md
+yazısı eklendi.
+
+[46] d011ed2 — 2026-02-01
+Başlık: imlâ düzeltmesi
+Açıklama: Araç ve amaç dengesi yazısında imla düzeltmesi yapıldı.
+
+[47] c17feda — 2026-03-08
+Başlık: Özgür Türkiye yazısı html formatına dönüştürüldü.
+Açıklama: "Özgür Yazılım Özgür Türkiye" yazısının HTML biçimi
+blog/ozgurvemilliyazilim.html olarak eklendi.
+
+[48] 9eac992 — 2026-03-14
+Başlık: Demokrasi ve Özgür Yazılım
+Açıklama: Gelir modeli ve demokrasi yolu olarak özgür yazılımı inceleyen
+blog/gelir_modeli_ve_demokrasi_yolu_olarak_ozgur_yazilim.md yazısı eklendi.
+
+[49] 446d5e2 — 2026-03-15
+Başlık: html demokrasi gelir modeli
+Açıklama: "Demokrasi ve Özgür Yazılım" yazısının HTML sürümü
+blog/gelir_modeli_ve_demokrasi_yolu_olarak_ozgur_yazilim.html olarak eklendi.
+
+[50] 246d77f — 2026-04-03
+Başlık: okumak
+Açıklama: Okuma üzerine blog/okumak.md yazısı eklendi.
+
+[51] a295117 — 2026-05-11
+Başlık: 21.yy
+Açıklama: 21. yüzyıl üzerine metin blog/21.yuzyil.txt olarak eklendi.
+
+[52] a52176f — 2026-06-14
+Başlık: he-man !
+Açıklama: "İdeal İnsana Doğru" yazısı blog/ideal_insana_dogru.md olarak ve
+img/he-man.jpg görseli eklendi.
+
+[53] 934f7a9 — 2026-08-24
+Başlık: "On and on My world keeps spinnin' round and round..."
+Açıklama: "Yeni Güne Karanlıklarla Başlamak" yazısı
+blog/yeni_gune_karanliklarla_baslamak.md olarak eklendi.
+
+[54] 814df91 — 2026-09-17
+Başlık: Cumhuriyet Dersleri 2
+Açıklama: blog/birhalkmetinleri/ klasörü altına birhalk.odt, birhalk.txt,
+birhalkmanifesto.odt ve manifesto.odt dosyaları eklendi.
+
+[55] 8705849 — 2026-09-27
+Başlık: Adil Hükümdar üzerine ilk izlenimler
+Açıklama: "Adil Hükümdar" eserinin giriş bölümü üzerine kısa notları içeren
+blog/adil_hukumdar.md yazısı eklendi.
+
+[56] 024a9c4 — 2026-12-05
+Başlık: Farkında mısınız ?
+Açıklama: "Farkında mısınız?" başlıklı yazı blog/farkinda_misiniz.md olarak
+eklendi.
+
+[57] 133ae95 — 2026-12-12
+Başlık: birhalk rumuz logo
+Açıklama: Birleşik Halk Dergisi'nin rumuz logosunun SVG ve PNG sürümleri
+(img/birhalk_rumuz.svg ve img/birhalk_rumuz.svg.png) eklendi.
+
+[58] a3f87f1 — 2026-12-27
+Başlık: web sitesi güncelleniyor 01
+Açıklama: Site tek sayfalık yapıdan çok sayfalı yapıya geçirildi. authors.js
+ve site-nav.js eklendi; depololar.html, felsefe.html, hakkimizda.html,
+iletisim.html, javascript.html, kaynak.html, lisanslar.html, mert-gor.html,
+organizasyonlar.html, yazarlar.html ve yazilar.html sayfaları oluşturuldu.
+33 blog yazısı yazilar/ altında ayrı HTML sayfalarına dönüştürüldü.
+index.html ve styles.css güncellendi; img/mertbjksmallsize.png eklendi.
+
+[59] 97db3bc — 2026-12-27
+Başlık: lisans güncellemesi
+Açıklama: LICENSE dosyası GNU Affero General Public License v3 (AGPLv3)
+metniyle güncellendi; README.md dosyasına AGPLv3-or-later lisans bildirimi ve
+"Copyright (C) 2025-2027 Birleşik Halk Dergisi Yazarları" telif hakkı bilgisi
+eklendi. Depoya .gitignore dosyası eklendi.
+
+[60] (bu commit) — 2026-12-27
+Başlık: web sitesi güncelleniyor 02: slogan, AGPL, kaynaklar, lisanslar ve ChangeLog
+Açıklama: Tüm sayfalarda logo anasayfaya bağlandı ve başlığın altına
+"Millet bir olsun Milletler eşit olsun" sloganı eklendi. Kaynak sayfasına
+özgür yazılım ve mahremiyet odaklı yayın açıklaması, abuse@qbnetworks.xyz
+iletişim bilgisi, GPG Key ID : 0xA45FAA3685170E38 ve hacker-how-to makale
+bağlantısı eklendi. Organizasyonlar sayfasına Milli Yazılımcı Ağı ve Linux
+Gelişim Ağı eklendi. Lisanslar sayfasına FSF'nin GPL uyumlu ve GPL uyumsuz
+özgür yazılım lisansları ile OSI onaylı açık kaynak lisansları özgün
+bağlantılarıyla listelendi. Tüm sayfalara AGPLv3-or-later tam lisans bildirimi
+ve "Copyright (C) 2025-2027 Birleşik Halk Dergisi Yazarları" telif hakkı
+yorumu eklendi; footer'a Kaynak Kod ve JavaScript Kodu bağlantıları konuldu,
+JavaScript kaynak kodları javascript.html sayfasında görüntülenebilir hale
+getirildi. İlk commit'ten itibaren 59 commit'i Türkiye Türkçesiyle anlatan
+ChangeLog dosyası oluşturuldu.

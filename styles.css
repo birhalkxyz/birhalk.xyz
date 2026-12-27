@@ -421,3 +421,12 @@ footer {
 .js-source-details[open] summary {
   margin-bottom: 0.5rem;
 }
+
+.license-notice {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 1px solid #e2e2e2;
+  border-radius: 4px;
+  background: #fafafa;
+  white-space: pre-wrap;
+}

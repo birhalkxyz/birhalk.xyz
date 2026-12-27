@@ -1,11 +1,12 @@
 /*
  * Birleşik Halk Dergisi — site JavaScript kodu
- * Copyright (C) 2025-2027 Birleşik Halk Dergisi
- * Lisans: AGPLv3-or-later (GNU Affero General Public License v3.0 veya sonrası)
- *
- * Bu program özgür yazılımdır: GNU Affero Genel Kamu Lisansı'nın Free Software
- * Foundation tarafından yayımlanan 3. sürümü veya (isteğe bağlı olarak) daha
- * sonraki bir sürümü altında yeniden dağıtabilir ve/veya değiştirebilirsiniz.
+ * Copyright (C) 2025-2027 Birleşik Halk Dergisi Yazarları
+
+ * This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+ * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+ * You should have received a copy of the GNU Affero General Public License along with this program. If not, see https://www.gnu.org/licenses/.
  */
 
 (function () {
