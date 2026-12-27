@@ -302,7 +302,7 @@ metniyle güncellendi; README.md dosyasına AGPLv3-or-later lisans bildirimi ve
 "Copyright (C) 2025-2027 Birleşik Halk Dergisi Yazarları" telif hakkı bilgisi
 eklendi. Depoya .gitignore dosyası eklendi.
 
-[60] (bu commit) — 2026-12-27
+[60] 09e8fde — 2026-12-27
 Başlık: web sitesi güncelleniyor 02: slogan, AGPL, kaynaklar, lisanslar ve ChangeLog
 Açıklama: Tüm sayfalarda logo anasayfaya bağlandı ve başlığın altına
 "Millet bir olsun Milletler eşit olsun" sloganı eklendi. Kaynak sayfasına
@@ -317,3 +317,9 @@ yorumu eklendi; footer'a Kaynak Kod ve JavaScript Kodu bağlantıları konuldu,
 JavaScript kaynak kodları javascript.html sayfasında görüntülenebilir hale
 getirildi. İlk commit'ten itibaren 59 commit'i Türkiye Türkçesiyle anlatan
 ChangeLog dosyası oluşturuldu.
+
+[61] (bu commit) — 2026-12-27
+Başlık: ChangeLog güncellendi: tüm commitler kayda alındı
+Açıklama: ChangeLog dosyasındaki [60] numaralı kayda 09e8fde commit hash'i
+eklendi ve bu değişikliği kaydeden commit [61] olarak ChangeLog'a eklendi.
+Böylece ilk commit'ten itibaren tüm commitler ChangeLog içinde yer alır.
