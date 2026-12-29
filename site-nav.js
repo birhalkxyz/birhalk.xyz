@@ -50,7 +50,12 @@
         '<li class="has-submenu">' +
           link(prefix + "yazarlar.html", "Yazarlar", active === "yazarlar") +
           '<ul class="submenu">' +
-            "<li>" + link(prefix + "yazilar.html", "Tüm Yazılar", active === "yazilar") + "</li>" +
+            '<li class="has-submenu">' +
+              link(prefix + "yazilar.html", "Tüm Yazılar", active === "yazilar") +
+              '<ul class="submenu">' +
+                "<li>" + link(prefix + "topluluk.html", "Topluluk", active === "topluluk") + "</li>" +
+              "</ul>" +
+            "</li>" +
             authorItems +
           "</ul>" +
         "</li>" +

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<!--
+  Birleşik Halk Dergisi
+  Copyright (C) 2025-2027 Birleşik Halk Dergisi Yazarları
+
+  This program is free software: you can redistribute it and/or modify it
+  under the terms of the GNU Affero General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  GNU Affero General Public License for more details.
+-->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../img/Turk.png" type="image/png">
+    <title>Bilimsel Sosyalist Perspektiften Özgür Yazılım, Artı-Değer Çelişkisi ve Bütünsel Hacker Diyalektiği – Birleşik Halk Dergisi</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-logo-link" href="../index.html" aria-label="Anasayfa">
+            <img class="site-logo" src="../img/birhalk_yeni.png" alt="Birleşik Halk Dergisi" width="963" height="964">
+        </a>
+        <h1>Birleşik Halk Dergisi</h1>
+        <p class="site-slogan">Millet bir olsun Milletler eşit olsun</p>
+        <nav class="site-nav" aria-label="Site menüsü" data-prefix="../" data-active="yazilar">
+            <ul>
+                <li><a href="../index.html">Anasayfa</a></li>
+                <li class="has-submenu">
+                    <a href="../yazarlar.html">Yazarlar</a>
+                    <ul class="submenu">
+                        <li class="has-submenu">
+                            <a href="../yazilar.html">Tüm Yazılar</a>
+                            <ul class="submenu">
+                                <li><a href="../topluluk.html">Topluluk</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="../mert-gor.html">Mert Gör (Kurucu Lider)</a>
+                            <ul class="submenu">
+                                <li><a href="../mert-gor.html#yazilari">Mert Gör Yazıları</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="../hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="../iletisim.html">İletişim</a></li>
+                <li class="has-submenu">
+                    <a href="../kaynak.html">Kaynak</a>
+                    <ul class="submenu">
+                        <li><a href="../depololar.html">Depolar</a></li>
+                        <li><a href="../organizasyonlar.html">Organizasyonlar</a></li>
+                        <li><a href="../lisanslar.html">Lisanslar</a></li>
+                        <li><a href="../felsefe.html">Felsefe</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="post">
+<h2
+id="bilimsel-sosyalist-perspektiften-özgür-yazılım-artı-değer-çelişkisi-ve-bütünsel-hacker-diyalektiği">Bilimsel
+Sosyalist Perspektiften Özgür Yazılım, Artı-Değer Çelişkisi ve Bütünsel
+Hacker Diyalektiği</h2>
+            <p class="post-author"><strong>Yazar: Topluluk</strong></p>
+<p><strong>Bütünü Bilmekten Bütüne Karar Vermeye</strong></p>
+<blockquote>
+<p><strong>Uyarlama notu:</strong> Bu metin, Birleşik Halk Dergisi'nde
+yayımlanan <a href="https://birhalk.xyz/yazilar/opencapital.html">aynı
+başlıklı yazının</a> eleştirel bir yeniden yazımıdır. Özgün yazının
+konusu, bölüm düzeni ve anlatım biçimi korunmuş; tezleri yeniden
+temellendirilmiş, veriler ve örnekler sonradan eklenmiştir. Özgün
+yazarın onayından geçmemiştir, buradaki görüşler ona atfedilemez.
+Lisans: CC BY-SA 4.0.</p>
+</blockquote>
+<hr />
+<h3 id="özet">Özet</h3>
+<p>Özgür yazılım, insanlığın ortaklaşa ürettiği en büyük kullanım değeri
+birikimlerinden biridir. Buna rağmen bu birikim bugün büyük ölçüde
+sermayenin hizmetinde çalışmaktadır. Bu yazıda söz konusu çelişki üç
+düzeyde incelenmektedir: değerin nasıl üretildiği ve kimin el koyduğu,
+geliştiricinin kendi ürününe nasıl yabancılaştığı, dağıtık görünen
+üretimin nasıl merkezi bir denetim altına girdiği.</p>
+<p>Temel tez şudur: Özgür yazılımın çelişkisi kodun içinde değil, kodun
+içinde üretildiği mülkiyet ilişkisindedir. Kod ortaktır; sunucu, marka,
+dağıtım kanalı ve ücret bordrosu özeldir. Bu nedenle çözüm yalnızca daha
+yetkin geliştiriciler yetiştirmek olamaz. Sistemin bütününü kavrayan
+bilgi, o bütün üzerinde karar verme gücüyle, yani örgütlü emekle
+birleşmek zorundadır.</p>
+<hr />
+<h3
+id="1-giriş-kullanım-değeri-artı-değer-ve-dijital-müştereklerin-sömürüsü">1.
+Giriş: Kullanım Değeri, Artı-Değer ve Dijital Müştereklerin
+Sömürüsü</h3>
+<p>Yazılımın bir kez yazıldıktan sonra kopyalanması neredeyse
+bedelsizdir. Özgür lisansla paylaşılan bir program satılmak için değil,
+kullanılmak için dolaşıma girer. Bu anlamda özgür yazılım öncelikle bir
+kullanım değeridir (use-value) ve kopyası, meta biçiminin dışına taşma
+eğilimi gösterir.</p>
+<p>Ancak buradan "özgür yazılım artı-değer üretmez" sonucu doğrudan
+çıkarılamaz. Artı-değer (surplus value) bir ürünün değil, bir emek
+ilişkisinin özelliğidir. Aynı kod satırı, akşam evinde gönüllü çalışan
+bir geliştirici tarafından yazıldığında artı-değer doğurmaz. Bir
+şirketin ücretli çalışanı tarafından, sermayenin değerlenme sürecinin
+parçası olarak yazıldığında ise doğurabilir. Lisans metni iki durumda da
+aynıdır; değişen toplumsal ilişkidir.</p>
+<p>Bu ayrım kuramsal bir incelik değildir. Linux Vakfı'nın Ekim 2026
+tarihli raporuna göre Linux'a yapılan katkıların <a
+href="https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026%20final.pdf?hsLang=en">yüzde
+80'inden fazlası şirket mühendislerinden</a> gelmektedir. LWN'in
+derlemesinde yalnızca 7.2 çekirdeği için <a
+href="https://lwn.net/Articles/1088776/">249 ayrı işveren</a>
+saptanmıştır. Dünyanın en bilinen özgür yazılımı, ağırlıklı olarak
+ücretli emeğin ürünüdür.</p>
+<p>Sermayenin özgür yazılımdan elde ettiği kazanç bu nedenle tek bir
+kaynağa indirgenemez. En az üç ayrı mekanizma vardır:</p>
+<table>
+<thead>
+<tr>
+<th>Mekanizma</th>
+<th>Nasıl işler?</th>
+<th>Kimin emeği?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ücretli emeğin sömürüsü</strong></td>
+<td>Geliştirici, sistem yöneticisi, destek ve veri merkezi çalışanı
+ücretinin karşılığından fazlasını üretir</td>
+<td>Ücretli emekçi</td>
+</tr>
+<tr>
+<td><strong>Karşılıksız emeğe el koyma</strong></td>
+<td>Gönüllünün yazdığı kod, bedeli ödenmemiş hazır bir üretim aracı
+olarak şirketin sürecine girer ve maliyetini düşürür</td>
+<td>Gönüllü ve bakımcı</td>
+</tr>
+<tr>
+<td><strong>Rant</strong></td>
+<td>Altyapı, marka, veri ve pazar yeri üzerindeki tekel, başka yerde
+üretilmiş artı-değerden pay alınmasını sağlar</td>
+<td>Toplumun bütünü</td>
+</tr>
+</tbody>
+</table>
+<p>Marx, <em>Kapital</em>'de sermayenin bilimi ve toplumsal işbirliğinin
+doğurduğu üretici gücü bedelsiz kullandığını gösterir. Özgür yazılım bu
+olgunun bugünkü en açık örneklerindendir. SaaS modeli de burada anlam
+kazanır: Satılan şey çoğu zaman kodun kendisi değil, kodun çalıştığı
+makineye, veriye ve sürekliliğe erişimdir.</p>
+<p>Müştereklerin çitlenmesi (enclosure of the commons) artık her zaman
+kodu gizleyerek yapılmaz. Kod açık bırakılır, çevresi çitlenir.</p>
+<p>Devletin yeri de aynı çerçevede ele alınmalıdır. Kapitalist devlet bu
+sürecin tarafsız bir kullanıcısı değildir; fikri mülkiyet hukuku, kamu
+ihaleleri ve teşviklerle çitin yasal zeminini kurar. Fakat kamu kaynağı
+aynı zamanda bir mücadele alanıdır. Kamu parasıyla yazılan kodun kamuya
+açılması talebi, bu alanda kazanılabilecek somut bir mevzidir.</p>
+<hr />
+<h3
+id="2-i̇ş-bölümü-ve-yabancılaşma-unix-felsefesinin-diyalektik-eleştirisi">2.
+İş Bölümü ve Yabancılaşma: UNIX Felsefesinin Diyalektik Eleştirisi</h3>
+<p>UNIX geleneğinin en bilinen ilkesi, her programın tek bir işi iyi
+yapmasıdır. Bu ilke ile kapitalist iş bölümü arasında kurulan benzerlik
+ilk bakışta güçlüdür: Küçük parçalar, dar görevler, bütünü göremeyen
+üreticiler. Fakat burada iki farklı şey birbirinden ayrılmalıdır.</p>
+<p><strong>Modülerlik, programlar arasındaki teknik bir
+düzendir.</strong> Parçaların birbirine nasıl bağlanacağını belirler.
+Birbirini hiç tanımayan insanların ortak bir ürün üzerinde
+çalışabilmesini kolaylaştırır; özgür yazılımın kitleselleşmesinin teknik
+koşullarından biridir.</p>
+<p><strong>Taylorizm ise insanlar arasındaki bir iktidar
+düzenidir.</strong> Özü işin küçük parçalara ayrılması değil,
+planlamanın yürütmeden koparılmasıdır. Neyin, niçin, hangi hızda
+yapılacağına yönetim karar verir; işçiye uygulamak kalır.</p>
+<p>Dolayısıyla geliştiriciyi yabancılaştıran, küçük bir araç yazması
+değildir. Yabancılaşma, yazdığı aracın ne için kullanılacağı, hangi
+ürüne ekleneceği ve ne zaman terk edileceği hakkında söz sahibi
+olmamasıyla başlar. Çekirdek geliştiricisinin kullanıcı alanını
+bilmemesi bir bilgi eksikliğidir ve öğrenmeyle giderilebilir. Aynı
+geliştiricinin yol haritasına karışamaması ise bir iktidar sorunudur ve
+öğrenmeyle giderilemez.</p>
+<p>Bugünkü yazılım işyerinde bu kopuş gündelik deneyimdir. Büyük iş
+küçük görev kayıtlarına bölünür, her kayda süre biçilir, süre performans
+puanına dönüşür. Geliştirici sistemin bütününü bildiğinde bile bütünle
+ilgili kararı bir başkası verir.</p>
+<p>Bilişsel parçalanma gerçektir, yenilikleri dar bir mikro
+optimizasyona sıkıştırdığı da doğrudur. Fakat bunun kaynağı UNIX'in
+tasarım ilkesinde değil, bu ilkeyi kendi denetim aracına çeviren üretim
+ilişkisindedir. <strong>Eleştirilmesi gereken modülerlik değil,
+modüllerin başına dikilen patrondur.</strong></p>
+<hr />
+<h3 id="3-sözde-merkeziyetsizlik-ve-yeni-monokültür-hegemonyası">3.
+Sözde Merkeziyetsizlik ve Yeni Monokültür Hegemonyası</h3>
+<p>Dağıtık sürüm kontrolü her geliştiriciye projenin tam bir kopyasını
+verir. Özgür lisans her kullanıcıya çatallama (fork) hakkı tanır.
+Biçimsel olarak bundan daha merkeziyetsiz bir üretim düzeni düşünmek
+güçtür. Buna karşın üretim birkaç platformda, birkaç vakıfta ve birkaç
+şirketin bütçesinde yoğunlaşmaktadır. Aynı Linux Vakfı raporuna göre
+2026 ortasında katkıların yüzde 51'i yalnızca 7 kuruluştan gelmiştir.
+Rapor bunu çeşitliliğin göstergesi saymaktadır; emeğin gözünden
+bakıldığında ise aynı sayı bir yoğunlaşma tablosudur.</p>
+<p>Burada sorunun adı doğru konulmalıdır. Herkesin ortak bir çekirdek
+kullanması kendi başına kötü değildir. Aynı işin yüz kez yapılmaması,
+toplumsal emekten tasarruf demektir. Tek tipleşmenin güvenlik ve
+bağımlılık riski elbette vardır; ancak asıl sorun kod tabanının tek
+olması değil, <strong>ortak kod tabanı üzerindeki denetimin ortak
+olmamasıdır.</strong></p>
+<p>İki örnek bu durumu göstermektedir.</p>
+<p><strong>Redis ve Valkey.</strong> Redis yıllarca izin verici BSD
+lisansıyla geliştirildi. Şirket Mart 2024'te lisansı kapalılığa doğru
+değiştirdi. Buna yanıt olarak doğan Valkey çatalı, Linux Vakfı çatısı
+altında <a
+href="https://www.theregister.com/2025/05/01/redis_returns_to_open_source/">AWS,
+Google ve Oracle gibi şirketlerin desteğiyle</a> sürdürüldü. Redis Mayıs
+2025'te <a
+href="https://www.infoq.com/news/2025/05/redis-agpl-license">AGPL
+lisansına</a> geçti. Çatallama hakkı işe yaradı ve kod açık kaldı. Fakat
+kavganın iki yanında da ağırlık sermayedeydi: Bir yanda projenin sahibi
+şirket, öte yanda onun kodundan bulut hizmeti satan devler. Hukuki hak
+herkesindir; o hakkı kısa sürede ve büyük ölçekte kullanacak kaynak
+herkesin değildir.</p>
+<p><strong>XZ Utils.</strong> Neredeyse her Linux dağıtımında bulunan bu
+sıkıştırma aracını yıllarca <a
+href="https://lwn.net/SubscriberLink/967866/374021ee30dda4b3/">tek bir
+kişi, kendi boş zamanında</a> ayakta tuttu. Bakımcı, işin <a
+href="https://www.sonarsource.com/blog/xz-tidelift-and-paying-the-maintainers/">ücretsiz
+bir hobi projesi</a> olduğunu açıkça yazmıştı. Yıllara yayılan bir baskı
+ve güven kazanma sürecinin sonunda projeye yerleşen bir saldırgan,
+2024'te ortaya çıkarılan arka kapıyı ekledi. Dünyanın altyapısı bir
+insanın yorgunluğuna yaslanmıştı ve o altyapıdan kazananlar bu
+yorgunluğu görmemişti.</p>
+<p>İki örnek aynı tablonun iki yüzüdür. Kazanç getiren yerde sermaye
+yoğunlaşır, bakım gerektiren yerde emek yalnız kalır.</p>
+<p>Sürecin yeni halkası yapay zekadır. Kamuya açık kod depoları büyük
+dil modellerinin eğitim malzemesi olmuştur. Milyonlarca geliştiricinin
+ortak birikimi, kapalı bir ürüne dönüşüp aynı geliştiricilere abonelikle
+geri satılabilmekte, üstelik işyerinde onların pazarlık gücünü
+zayıflatmak için kullanılabilmektedir. Çitleme bu kez kodun çevresine
+değil, koddan süzülen bilgiye çekilmektedir.</p>
+<hr />
+<h3 id="4-çözüm-önerisi-ekoller-arası-sentez-ve-diyalektik-algoritma">4.
+Çözüm Önerisi: Ekoller Arası Sentez ve Diyalektik Algoritma</h3>
+<p>Diyalektik, ekollerin iyi yanlarını seçip bir araya getirmek
+değildir. Aşma (Aufhebung), bir çelişkinin kendi hareketi içinde hem
+korunarak hem de ortadan kaldırılarak daha ileri bir düzeye
+taşınmasıdır. Buradaki çelişki UNIX ile GNU arasında değil,
+<strong>toplumsal olarak üretilen yazılım ile ona özel olarak el
+konulması arasındadır.</strong> Ekollere bu gözle bakıldığında her biri
+aynı soruya verilmiş tarihsel bir yanıt olarak okunabilir.</p>
+<h4 id="41-ekoller-arası-diyalog-ve-teknoloji-transferi">4.1 Ekoller
+Arası Diyalog ve Teknoloji Transferi</h4>
+<table>
+<thead>
+<tr>
+<th>Ekol</th>
+<th>Doğduğu zemin</th>
+<th>Bıraktığı ders</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UNIX</strong></td>
+<td>Bir telekom tekelinin araştırma laboratuvarı</td>
+<td>Birleşebilen küçük araçlar; ama mülkiyeti şirkette kalan bilgi
+sonunda çitlenir</td>
+</tr>
+<tr>
+<td><strong>BSD</strong></td>
+<td>Kamu üniversitesi</td>
+<td>Mimari bütünlük ve tutarlılık; ama izin verici lisans, kodun kapalı
+ürünlere girmesine engel olmaz</td>
+</tr>
+<tr>
+<td><strong>GNU</strong></td>
+<td>Çitlemeye karşı bilinçli bir itiraz</td>
+<td>Copyleft: ortak olanı ortak tutan hukuki araç; ama lisans tek başına
+ücret ve altyapı sorununu çözmez</td>
+</tr>
+<tr>
+<td><strong>Linux</strong></td>
+<td>Gönüllü ağ, ardından şirket destekli üretim</td>
+<td>Dünya ölçeğinde işbirliği mümkündür; ama bütçeyi veren, yönü de
+etkiler</td>
+</tr>
+<tr>
+<td><strong>Kapalı kaynak</strong></td>
+<td>Şirket mülkiyeti</td>
+<td>Planlı ve düzenli bakım emeği gerekir; ama o plan kara göre
+yapılır</td>
+</tr>
+</tbody>
+</table>
+<p>Ekoller arasında teknik bilgi alışverişi gereklidir. Fakat bu
+diyaloğun asıl konusu hangi çekirdeğin üstün olduğu değil, hangi
+mülkiyet ve yönetişim biçiminin müştereği koruduğudur.</p>
+<p>Lisans bu nedenle ikincil bir ayrıntı değildir. İzin verici
+lisanslar, müşterekten şirkete tek yönlü bir akışa izin verir. GPL,
+dağıtılan türevlerin de özgür kalmasını şart koşar. AGPL, bu şartı
+değiştirilmiş yazılımın ağ üzerinden hizmet olarak sunulduğu duruma
+genişletir. Bunlar güçlü araçlardır, fakat program değildirler: Copyleft
+kodu korur, kodu yazanın ücretini ve iş güvencesini korumaz.</p>
+<h4 id="42-bütünsel-sistem-mühendislerinin-yetiştirilmesi">4.2 Bütünsel
+Sistem Mühendislerinin Yetiştirilmesi</h4>
+<p>Donanımdan çekirdeğe, ağdan güvenliğe kadar sistemin bütününü
+kavrayan geliştiriciler yetiştirilmelidir. Bu hedef doğrudur, ancak üç
+koşulla.</p>
+<p><strong>Birincisi, bütünsellik tek bir kişinin omuzlarına
+yüklenemez.</strong> Çağdaş bir sistemin her katmanında uzmanlaşmak bir
+insan ömrüne sığmaz. Bütünü bilen özne tek tek dahiler değil, bilgisini
+paylaşan ve görevlerini dönüşümlü üstlenen kolektiftir. Marx'ın toplam
+işçi (Gesamtarbeiter) kavramı tam da buna işaret eder.</p>
+<p><strong>İkincisi, bütünsellik sermayenin talebiyle
+karıştırılmamalıdır.</strong> İş ilanları da her katmanı bilen
+geliştirici arar. Orada istenen çok yönlü gelişmiş insan değil, birkaç
+kişinin işini tek ücretle yapacak çalışandır. Aynı beceri, bir yerde
+özgürleşme, öbür yerde yoğunlaştırılmış sömürü anlamına gelir. Farkı
+belirleyen, emek süresi ve karar hakkıdır.</p>
+<p><strong>Üçüncüsü, bütünsellik zaman ister.</strong> Günde on saat
+çalışan bir emekçiye çekirdek kaynak kodu okumasını öğütlemek boş bir
+öğüttür. Çok yönlü insan özgür zamanda gelişir. Çalışma süresinin ücret
+kaybı olmadan kısaltılması bu yüzden bir eğitim politikasıdır da.</p>
+<h4 id="43-çoklu-sistemlerde-üretim-pratiği">4.3 Çoklu Sistemlerde
+Üretim Pratiği</h4>
+<p>Farklı işletim sistemlerinde, derleyicilerde ve lisans modellerinde
+üretim yapmak gerçek bir yetkinlik kazandırır ve tek bir sağlayıcıya
+bağımlılığı azaltır. Bu pratiğin kalıcı olması için teknik çeşitliliğin
+örgütlü biçimlere kavuşması gerekir:</p>
+<ol type="1">
+<li><strong>İşyerinde:</strong> Bilişim emekçilerinin sendikalaşması;
+görev dağılımı, süre, yapay zeka kullanımı ve açık kaynağa ayrılan mesai
+üzerinde toplu söz hakkı.</li>
+<li><strong>Projede:</strong> Bakım emeğinin ücretli ve güvenceli iş
+sayılması; markanın, alan adının ve yol haritasının tek bir şirkete
+bırakılmaması; kararların katkı verenler ve kullananlarca birlikte
+alınması.</li>
+<li><strong>Altyapıda:</strong> Kooperatif ve kamusal barındırma,
+federatif ağlar, kamu parasıyla üretilen kodun kamuya açılması.
+Kooperatiflerin piyasa baskısı altında sınırlı kaldığı unutulmadan.</li>
+<li><strong>Toplum ölçeğinde:</strong> Hesaplama altyapısının toplumsal
+mülkiyeti ve demokratik denetimi.</li>
+</ol>
+<p>"Diyalektik algoritma" bir kod parçası değil, bir çalışma yöntemidir
+ve adımları açıkça yazılabilir:</p>
+<blockquote>
+<p><strong>Kullan</strong> → <strong>çelişkiyi saptamak için
+sor</strong> (kimin elinde, kimin denetiminde, kimin yararına?) →
+<strong>birlikte değiştir</strong> → <strong>değişikliği müşterek olarak
+güvenceye al</strong> → <strong>sonucu örgütlü biçimde sına</strong> →
+<strong>yeniden başla.</strong></p>
+</blockquote>
+<hr />
+<h3 id="sonuç">Sonuç</h3>
+<p>Özgür yazılım, insanların patron emri olmadan da dünya ölçeğinde
+karmaşık bir üretimi örgütleyebileceğini göstermiştir. Bu,
+küçümsenemeyecek bir tarihsel kanıttır. Aynı özgür yazılım, üretim
+araçları ve altyapı özel mülkiyette kaldıkça ortak emeğin sermayenin
+girdisine dönüştüğünü de göstermiştir. İki olgu birbirini çürütmez; aynı
+çelişkinin iki yanıdır.</p>
+<p>Farklı sistemleri kod yazarak tanıyan geliştirici, bu çelişkiyi
+görebilecek ayrıcalıklı bir yerde durur. Fakat görmek aşmak değildir.
+Geliştirici tekelleşmiş yapıları usta bir birey olarak değil, ücretli
+emekçi olduğunu bilen ve depodaki, çağrı merkezindeki, çip
+fabrikasındaki emekçiyle aynı zincirin halkası olduğunu kavrayan bir
+sınıfın üyesi olarak aşabilir.</p>
+<p>Bütünsel hacker, her şeyi tek başına bilen kişi değildir.
+<strong>Bildiğini müşterekleştiren, müştereği savunmak için örgütlenen
+kişidir.</strong> Yazılımın insanlığın ortak entelektüel mirası olması,
+ancak o mirası üretenlerin onun üzerinde karar sahibi olmasıyla
+mümkündür.</p>
+<hr />
+<h3 id="kaynaklar">Kaynaklar</h3>
+<ul>
+<li>Birleşik Halk Dergisi, <a
+href="https://birhalk.xyz/yazilar/opencapital.html">özgün yazı</a></li>
+<li>Linux Vakfı, <a
+href="https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026%20final.pdf?hsLang=en">Linux'un
+35 yılı araştırma raporu</a>, Ekim 2026</li>
+<li>LWN, <a href="https://lwn.net/Articles/1088776/">7.2 çekirdeği
+geliştirme istatistikleri</a>, 17 Ağustos 2026</li>
+<li>The Register, <a
+href="https://www.theregister.com/2025/05/01/redis_returns_to_open_source/">Redis'in
+AGPL'e geçişi</a>, 1 Mayıs 2025</li>
+<li>InfoQ, <a
+href="https://www.infoq.com/news/2025/05/redis-agpl-license">Redis AGPL
+lisansı</a>, Mayıs 2025</li>
+<li>LWN, <a
+href="https://lwn.net/SubscriberLink/967866/374021ee30dda4b3/">XZ arka
+kapısı incelemesi</a>, 2024</li>
+<li>Sonar, <a
+href="https://www.sonarsource.com/blog/xz-tidelift-and-paying-the-maintainers/">XZ
+ve bakımcıların ücretlendirilmesi</a></li>
+<li>Karl Marx, <em>Kapital</em>, Cilt 1 (işbirliği, iş bölümü ve
+manüfaktür, makine ve büyük sanayi bölümleri)</li>
+</ul>
+<p><strong>Etiketler:</strong> özgür yazılım, artı-değer, müşterekler,
+copyleft, yabancılaşma, bilişim emeği, hacker kültürü, sınıf
+mücadelesi</p>
+<p><em>Lisans: CC BY-SA 4.0</em></p>
+            <p class="post-source"><a href="../blog/opencapital/ozgur-yazilim-arti-deger-ve-butunsel-hackerb.md">Kaynak: blog/opencapital/ozgur-yazilim-arti-deger-ve-butunsel-hackerb.md</a></p>
+            <p class="post-back"><a href="../topluluk.html">← Topluluk yazılarına dön</a> · <a href="../yazilar.html">Tüm yazılar</a></p>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2025-2027 Birleşik Halk Dergisi Yazarları <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 or later</a></p>
+        <p><a href="https://github.com/birhalkxyz/birhalk.xyz">Kaynak Kod</a> · <a href="../javascript.html">JavaScript Kodu</a></p>
+    </footer>
+    <script src="../authors.js"></script>
+    <script src="../site-nav.js"></script>
+</body>
+</html>
